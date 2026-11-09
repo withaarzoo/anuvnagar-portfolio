@@ -1,0 +1,44 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="codBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1B1F"/>
+      <stop offset="50%" stop-color="#0E0D10"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <linearGradient id="codGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDF00"/>
+      <stop offset="50%" stop-color="#E5A910"/>
+      <stop offset="100%" stop-color="#B87308"/>
+    </linearGradient>
+    <filter id="codGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <!-- App Icon Base -->
+  <rect width="80" height="80" rx="18" fill="url(#codBg)"/>
+  <rect x="1" y="1" width="78" height="78" rx="17" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.5"/>
+  
+  <!-- Camo / Texture Overlay -->
+  <path d="M0 25L35 0H55L0 55V25Z" fill="#25242A" fill-opacity="0.3"/>
+  <path d="M25 80L80 25V45L45 80H25Z" fill="#25242A" fill-opacity="0.25"/>
+
+  <!-- Tactical Soldier Silhouette / Skull Emblem -->
+  <g filter="url(#codGlow)">
+    <!-- Skull / Mask Emblem -->
+    <path d="M40 18C31 18 26 23 26 31C26 38 30 43 32 46V51H48V46C50 43 54 38 54 31C54 23 49 18 40 18Z" fill="#EEEEF0"/>
+    <!-- Eye sockets -->
+    <ellipse cx="34" cy="32" rx="3.5" ry="4.5" fill="#121214"/>
+    <ellipse cx="46" cy="32" rx="3.5" ry="4.5" fill="#121214"/>
+    <!-- Nose cavity -->
+    <path d="M40 37L38 41H42L40 37Z" fill="#121214"/>
+    <!-- Teeth / Mask slits -->
+    <line x1="36" y1="47" x2="36" y2="50" stroke="#121214" stroke-width="1.5"/>
+    <line x1="40" y1="47" x2="40" y2="50" stroke="#121214" stroke-width="1.5"/>
+    <line x1="44" y1="47" x2="44" y2="50" stroke="#121214" stroke-width="1.5"/>
+  </g>
+
+  <!-- CALL OF DUTY Ribbon / Badge -->
+  <rect x="8" y="55" width="64" height="17" rx="4" fill="#0A0A0C" stroke="url(#codGold)" stroke-width="1"/>
+  <text x="40" y="64" font-family="'Impact', 'Arial Black', sans-serif" font-size="7.5" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.8">CALL OF DUTY</text>
+  <text x="40" y="70" font-family="-apple-system, sans-serif" font-size="5" font-weight="800" fill="url(#codGold)" text-anchor="middle" letter-spacing="1">M O B I L E</text>
+</svg>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Loading Portfolio — Anuv Nagar">
+    <meta name="theme-color" content="#0B0B0E">
+
+    <title>Loading — Anuv Nagar</title>
+
+    <!-- Google Fonts: Inter & Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Inter:wght@300;400;500;600;700&family=Pixelify+Sans:wght@400;500;600;700&family=Silkscreen&display=swap"
+        rel="stylesheet">
+
+    <!-- Geist Pixel Font CDN & Direct WOFF2 Preload -->
+    <link rel="preload"
+        href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-pixel/files/geist-pixel-latin-elsh-normal.woff2"
+        as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-pixel/index.min.css">
+
+    <!-- Remix Icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+
+    <!-- Preload Main Website Stylesheet & Script -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    <link rel="preload" href="assets/images/about-portrait.jpg" as="image">
+    <link rel="preload" href="assets/images/about-photography.jpg" as="image">
+
+    <style>
+        @font-face {
+            font-family: 'Geist Pixel Variable';
+            font-style: normal;
+            font-display: swap;
+            font-weight: 100 900;
+            src: url('https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-pixel/files/geist-pixel-latin-elsh-normal.woff2') format('woff2');
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+
+        :root {
+            --color-bg: #0B0B0E;
+            --color-accent: #DD0E45;
+            --color-accent-glow: #FF2E67;
+            --color-accent-dark: #92082C;
+            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-accent: 'Geist Pixel Variable', monospace;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: #FFFFFF;
+            font-family: var(--font-primary);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+            transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
+        }
+
+        body.page-exit {
+            opacity: 0;
+            filter: blur(8px);
+        }
+
+        /* Ambient Center Glow matching Website Theme */
+        .loading-ambient {
+            position: absolute;
+            width: 520px;
+            height: 520px;
+            border-radius: 50%;
+            background: radial-gradient(circle,
+                    rgba(221, 14, 69, 0.22) 0%,
+                    rgba(221, 14, 69, 0.08) 45%,
+                    transparent 70%);
+            filter: blur(50px);
+            pointer-events: none;
+            z-index: 1;
+            animation: ambientPulse 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes ambientPulse {
+            0% {
+                transform: scale(0.9);
+                opacity: 0.7;
+            }
+
+            100% {
+                transform: scale(1.1);
+                opacity: 1;
+            }
+        }
+
+        /* Subtle Vertical Grid Lines matching Hero Section */
+        .loading-grid {
+            position: absolute;
+            inset: 0;
+            max-width: 800px;
+            margin-inline: auto;
+            padding-inline: 24px;
+            display: flex;
+            justify-content: space-between;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.5;
+        }
+
+        .grid-line {
+            width: 1px;
+            height: 100%;
+            background: linear-gradient(180deg,
+                    rgba(255, 255, 255, 0.02) 0%,
+                    rgba(255, 255, 255, 0.05) 50%,
+                    rgba(255, 255, 255, 0.02) 100%);
+        }
+
+        /* Centered Loading Container */
+        .loading-container {
+            position: relative;
+            z-index: 5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+        }
+
+        /* ==========================================================================
+           Custom Uiverse Loader (Styled to Portfolio Palette)
+           From Uiverse.io by ashif_6672
+           ========================================================================== */
+        .loader {
+            height: 60px;
+            aspect-ratio: 2;
+            position: relative;
+            filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.8));
+        }
+
+        /* Glass / Titanium Tilting Ramp */
+        .loader:before {
+            content: "";
+            position: absolute;
+            inset: 100% 75% -3px 0;
+            background: rgba(255, 255, 255, 0.22);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 4px;
+            box-shadow:
+                0 2px 10px rgba(0, 0, 0, 0.7),
+                inset 0 1px 0 rgba(255, 255, 255, 0.25);
+            animation: l4-0 1s linear infinite alternate;
+        }
+
+        /* Glowing Accent Red Bouncing Sphere */
+        .loader:after {
+            content: "";
+            position: absolute;
+            inset: auto 42.5% 0;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%,
+                    var(--color-accent-glow) 0%,
+                    var(--color-accent) 65%,
+                    var(--color-accent-dark) 100%);
+            box-shadow:
+                0 0 18px rgba(221, 14, 69, 0.85),
+                0 0 36px rgba(221, 14, 69, 0.45),
+                inset 0 -2px 6px rgba(0, 0, 0, 0.45);
+            animation:
+                l4-1 1s cubic-bezier(0, 700, 1, 700) infinite alternate,
+                l4-2 1s linear infinite alternate;
+        }
+
+        @keyframes l4-0 {
+
+            0%,
+            30% {
+                translate: 0% -2px;
+                rotate: 20deg;
+            }
+
+            70%,
+            to {
+                translate: 300% -2px;
+                rotate: -20deg;
+            }
+        }
+
+        @keyframes l4-1 {
+
+            0%,
+            2% {
+                bottom: 0%;
+            }
+
+            98%,
+            to {
+                bottom: 0.1%;
+            }
+        }
+
+        @keyframes l4-2 {
+            0% {
+                translate: -220%;
+            }
+
+            to {
+                translate: 220%;
+            }
+        }
+
+        /* Minimal Status Indicator */
+        .loading-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: #8E8E93;
+            letter-spacing: 0.02em;
+            font-weight: 400;
+            user-select: none;
+            animation: textFade 1.6s ease-in-out infinite alternate;
+        }
+
+        .loading-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--color-accent);
+            box-shadow: 0 0 8px rgba(221, 14, 69, 0.8);
+        }
+
+        @keyframes textFade {
+            0% {
+                opacity: 0.55;
+            }
+
+            100% {
+                opacity: 0.95;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Ambient Center Glow Blob -->
+    <div class="loading-ambient" aria-hidden="true"></div>
+
+    <!-- Subtle Guide Grid Lines -->
+    <div class="loading-grid" aria-hidden="true">
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+    </div>
+
+    <!-- Centered Loader Content -->
+    <div class="loading-container">
+        <!-- From Uiverse.io by ashif_6672 -->
+        <div class="loader" aria-label="Loading portfolio experience"></div>
+
+        <div class="loading-status">
+            <span class="loading-dot" aria-hidden="true"></span>
+            <span>Loading experience...</span>
+        </div>
+    </div>
+
+    <!-- Preload & Transition Script -->
+    <script>
+        (function () {
+            // Assets to preload in browser cache before entering homepage
+            const criticalAssets = [
+                'css/style.css',
+                'js/main.js',
+                'assets/images/about-portrait.jpg',
+                'assets/images/about-photography.jpg',
+                'assets/images/about-photo-2.jpg',
+                'assets/images/about-photo-3.jpg',
+                'assets/images/about-photo-4.jpg',
+                'assets/images/project-1.png',
+                'assets/images/project-2.png'
+            ];
+
+            // Preload images into cache
+            const imagePromises = criticalAssets
+                .filter(url => url.endsWith('.jpg') || url.endsWith('.png'))
+                .map(url => new Promise(resolve => {
+                    const img = new Image();
+                    img.onload = resolve;
+                    img.onerror = resolve; // Continue even if an asset fails
+                    img.src = url;
+                }));
+
+            // Preload and compile critical fonts in browser memory
+            const fontPixelPromise = (document.fonts && document.fonts.load)
+                ? document.fonts.load('16px "Geist Pixel Variable"')
+                : Promise.resolve();
+
+            const fontInterPromise = (document.fonts && document.fonts.load)
+                ? document.fonts.load('16px "Inter"')
+                : Promise.resolve();
+
+            const fontsReadyPromise = (document.fonts && document.fonts.ready)
+                ? document.fonts.ready
+                : Promise.resolve();
+
+            // Display duration (2.8s) so user sees and enjoys the full seesaw & bouncing ball animation
+            const minTimerPromise = new Promise(resolve => setTimeout(resolve, 2800));
+
+            // When fonts, images & 2.8s duration are satisfied
+            Promise.all([fontPixelPromise, fontInterPromise, fontsReadyPromise, minTimerPromise, ...imagePromises]).then(() => {
+                sessionStorage.setItem('portfolio_preloaded', 'true');
+                document.body.classList.add('page-exit');
+                setTimeout(() => {
+                    window.location.replace('index.html?loaded=true');
+                }, 480);
+            });
+        })();
+    </script>
+</body>
+
+</html>

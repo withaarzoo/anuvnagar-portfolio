@@ -1,0 +1,43 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="birdRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3B30"/>
+      <stop offset="100%" stop-color="#C0160C"/>
+    </linearGradient>
+    <linearGradient id="beakYellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App Icon Base -->
+  <rect width="80" height="80" rx="18" fill="url(#abBg)"/>
+  <rect x="1" y="1" width="78" height="78" rx="17" stroke="rgba(255, 255, 255, 0.25)" stroke-width="1.5"/>
+
+  <!-- Red Bird Body -->
+  <circle cx="40" cy="42" r="28" fill="url(#birdRed)"/>
+  <!-- Belly -->
+  <path d="M22 52C26 63 34 68 40 68C46 68 54 63 58 52C52 48 44 47 40 47C36 47 28 48 22 52Z" fill="#F87171" fill-opacity="0.85"/>
+
+  <!-- Top Feathers / Crest -->
+  <path d="M36 18C33 11 25 12 28 17C29 19 32 20 36 21" stroke="#C0160C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M42 17C45 9 53 10 50 16C49 18 46 19 42 20" stroke="#C0160C" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Big Thick Eyebrows -->
+  <polygon points="18,29 39,37 39,32 22,25" fill="#18181B"/>
+  <polygon points="62,29 41,37 41,32 58,25" fill="#18181B"/>
+
+  <!-- Eyes -->
+  <circle cx="33" cy="39" r="6.5" fill="#FFFFFF"/>
+  <circle cx="47" cy="39" r="6.5" fill="#FFFFFF"/>
+  <circle cx="35" cy="39" r="3" fill="#18181B"/>
+  <circle cx="45" cy="39" r="3" fill="#18181B"/>
+
+  <!-- Yellow Beak -->
+  <polygon points="32,43 48,43 40,56" fill="url(#beakYellow)" stroke="#CA8A04" stroke-width="1"/>
+  <line x1="33" y1="46" x2="47" y2="46" stroke="#9A3412" stroke-width="1.2"/>
+</svg>

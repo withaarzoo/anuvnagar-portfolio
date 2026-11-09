@@ -1,0 +1,40 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pubgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#231F1C"/>
+      <stop offset="60%" stop-color="#141210"/>
+      <stop offset="100%" stop-color="#080706"/>
+    </linearGradient>
+    <linearGradient id="pubgGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA800"/>
+      <stop offset="100%" stop-color="#FF6B00"/>
+    </linearGradient>
+    <linearGradient id="helmetSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4B4B52"/>
+      <stop offset="50%" stop-color="#2D2D35"/>
+      <stop offset="100%" stop-color="#19191E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App Icon Base -->
+  <rect width="80" height="80" rx="18" fill="url(#pubgBg)"/>
+  <rect x="1" y="1" width="78" height="78" rx="17" stroke="rgba(255, 168, 0, 0.35)" stroke-width="1.5"/>
+
+  <!-- Level 3 Spetsnaz Helmet -->
+  <path d="M40 14C28 14 20 22 19 32C19 36 20 44 24 49L26 53H54L56 49C60 44 61 36 61 32C60 22 52 14 40 14Z" fill="url(#helmetSteel)" stroke="#5A5A65" stroke-width="1.5"/>
+  
+  <!-- Helmet Visor (Welding Shield) -->
+  <rect x="23" y="31" width="34" height="13" rx="3" fill="#111114" stroke="#6E6E78" stroke-width="1.5"/>
+  <rect x="26" y="35" width="28" height="5" rx="1.5" fill="#050508"/>
+  <line x1="28" y1="37.5" x2="52" y2="37.5" stroke="#FFA800" stroke-width="1.5" stroke-opacity="0.8"/>
+
+  <!-- Rivets and Helmet Details -->
+  <circle cx="23" cy="27" r="1.5" fill="#8E8E98"/>
+  <circle cx="57" cy="27" r="1.5" fill="#8E8E98"/>
+  <path d="M36 14V22H44V14" stroke="#3A3A42" stroke-width="1.5"/>
+
+  <!-- PUBG MOBILE Badge -->
+  <rect x="12" y="55" width="56" height="17" rx="3.5" fill="#0C0A09" stroke="url(#pubgGold)" stroke-width="1.2"/>
+  <text x="40" y="65" font-family="'Impact', 'Arial Black', sans-serif" font-size="9" font-weight="900" fill="url(#pubgGold)" text-anchor="middle" letter-spacing="1">PUBG</text>
+  <text x="40" y="70" font-family="-apple-system, sans-serif" font-size="4.5" font-weight="800" fill="#EEEEEE" text-anchor="middle" letter-spacing="0.8">MOBILE</text>
+</svg>

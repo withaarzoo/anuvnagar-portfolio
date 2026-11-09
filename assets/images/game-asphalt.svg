@@ -1,0 +1,39 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="asphaltBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00122E"/>
+      <stop offset="50%" stop-color="#0A2C64"/>
+      <stop offset="100%" stop-color="#010614"/>
+    </linearGradient>
+    <linearGradient id="nitroCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#0099FF"/>
+      <stop offset="100%" stop-color="#7000FF"/>
+    </linearGradient>
+    <linearGradient id="redStreak" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF0055"/>
+      <stop offset="100%" stop-color="#FF5500"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App Icon Base -->
+  <rect width="80" height="80" rx="18" fill="url(#asphaltBg)"/>
+  <rect x="1" y="1" width="78" height="78" rx="17" stroke="rgba(0, 240, 255, 0.3)" stroke-width="1.5"/>
+
+  <!-- Speed Streaks / Headlights -->
+  <path d="M5 25L75 12" stroke="url(#nitroCyan)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M10 40L70 30" stroke="url(#redStreak)" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Supercar Silhouette from Front Angle -->
+  <path d="M22 45L27 34L35 30H45L53 34L58 45L62 48L60 54H20L18 48L22 45Z" fill="#0E1626" stroke="#00F0FF" stroke-width="1.5"/>
+  <!-- Windshield -->
+  <path d="M29 35L35 32H45L51 35L48 42H32L29 35Z" fill="url(#nitroCyan)" opacity="0.85"/>
+  <!-- Glowing Headlights -->
+  <polygon points="21,47 28,45 27,48" fill="#00FFFF"/>
+  <polygon points="59,47 52,45 53,48" fill="#00FFFF"/>
+
+  <!-- ASPHALT 8 / AIRBORNE Typography -->
+  <text x="40" y="62" font-family="'Impact', 'Arial Black', sans-serif" font-size="10" font-weight="900" font-style="italic" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">ASPHALT</text>
+  <rect x="22" y="66" width="36" height="7" rx="2" fill="#E11D48"/>
+  <text x="40" y="71.5" font-family="-apple-system, sans-serif" font-size="4.5" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.2">AIRBORNE</text>
+</svg>
