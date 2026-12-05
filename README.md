@@ -40,7 +40,7 @@ This GitHub repository contains the main project structure and starter code file
 
 The project assets, custom illustrations, and step-by-step code explanation are covered in detail inside the full YouTube tutorial. You can download the required assets and follow the tutorial step by step from here:
 
-YouTube Tutorial: [watch now](https://www.youtube.com/@CodeWithAarzoo)
+YouTube Tutorial: [watch now](https://youtu.be/xWD6QT91grU)
 
 ---
 
