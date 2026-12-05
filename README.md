@@ -46,7 +46,7 @@ YouTube Tutorial: [watch now](https://www.youtube.com/@CodeWithAarzoo)
 
 ## Live Demo
 
-You can check the live version of this website here: [click me](https://anuvnagarportfolio-cwa.netlify.app/)
+You can check the live version of this website here: [click me](https://anuvvnagar-portfolio-cwa.netlify.app/)
 
 ---
 
@@ -113,13 +113,13 @@ portfolio-website/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/withaarzoo/portfolio-website.git
+git clone https://github.com/withaarzoo/anuvnagar-portfolio.git
 ```
 
 1. Open the project folder
 
 ```bash
-cd portfolio-website
+cd anuvnagar-portfolio
 ```
 
 1. Run the project using Live Server
